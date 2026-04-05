@@ -1,0 +1,11 @@
+streamlit==1.33.0
+pandas==2.2.2
+openpyxl==3.1.5
+pytesseract==0.3.10
+opencv-python-headless==4.10.0.84
+Pillow==10.3.0
+numpy==1.26.4
+supabase==2.15.0
+PyYAML==6.0.2
+
+openai==1.107.1
